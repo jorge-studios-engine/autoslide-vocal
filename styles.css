@@ -3163,29 +3163,29 @@ kbd {
 :root,
 :root[data-theme='light'] {
   color-scheme: light;
-  --bg: #F5EFE6;
-  --bg-elevated: #EDE5D8;
-  --bg-card: #EDE5D8;
-  --bg-input: #FAF6F0;
-  --bg-active: #E4DAC9;
-  --border: #D8CEBE;
-  --border-strong: #B8AB96;
-  --text: #27272A;
-  --text-soft: #3F3F46;
-  --text-muted: #52525B;
-  --accent: #27272A;
-  --accent-strong: #27272A;
-  --accent-contrast: #F5EFE6;
+  --bg: #FFFFFF;
+  --bg-elevated: #FFFFFF;
+  --bg-card: #FFFFFF;
+  --bg-input: #F7F7F7;
+  --bg-active: #EFEFEF;
+  --border: #E5E5E5;
+  --border-strong: #CCCCCC;
+  --text: #000000;
+  --text-soft: #1F1F1F;
+  --text-muted: #525252;
+  --accent: #000000;
+  --accent-strong: #000000;
+  --accent-contrast: #FFFFFF;
   --karaoke: #0369A1;
-  --proj-bg: #F5EFE6;
-  --proj-text: #27272A;
-  --proj-active-text: #18181B;
-  --proj-hud-bg: rgba(237, 229, 216, 0.94);
-  --proj-hud-border: #B8AB96;
-  --proj-hud-text: #27272A;
-  --ok: #27272A;
-  --warn: #52525B;
-  --danger: #27272A;
+  --proj-bg: #FFFFFF;
+  --proj-text: #000000;
+  --proj-active-text: #000000;
+  --proj-hud-bg: rgba(255, 255, 255, 0.94);
+  --proj-hud-border: #CCCCCC;
+  --proj-hud-text: #000000;
+  --ok: #000000;
+  --warn: #525252;
+  --danger: #000000;
 }
 
 :root[data-theme='dark'] {
@@ -3843,7 +3843,7 @@ body,
   align-items: center;
   justify-content: center;
   padding: 24px;
-  background-color: #F5EFE6;
+  background-color: #FFFFFF;
   opacity: 1;
   visibility: visible;
   transition: opacity 380ms ease, visibility 380ms ease;
@@ -3864,13 +3864,13 @@ body,
   padding: 40px 32px 32px;
   border-radius: 28px;
   background-color: #FFFFFF;
-  border: 1px solid rgba(39, 39, 42, 0.08);
-  box-shadow: 0 20px 50px rgba(39, 39, 42, 0.1), 0 4px 12px rgba(39, 39, 42, 0.04);
+  border: 1px solid #E5E5E5;
+  box-shadow: 0 18px 48px rgba(0, 0, 0, 0.08), 0 4px 12px rgba(0, 0, 0, 0.04);
   display: flex;
   flex-direction: column;
   align-items: center;
   text-align: center;
-  color: #27272A;
+  color: #000000;
 }
 
 :root[data-theme='dark'] .boot-card {
@@ -3889,9 +3889,9 @@ body,
   font-size: 24px;
   font-weight: 900;
   letter-spacing: 0.04em;
-  background-color: #27272A;
+  background-color: #000000;
   color: #FFFFFF;
-  box-shadow: 0 8px 20px rgba(39, 39, 42, 0.22);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.16);
   margin-bottom: 20px;
 }
 
@@ -3913,7 +3913,7 @@ body,
   margin: 8px 0 24px;
   font-size: 15px;
   font-weight: 500;
-  color: #52525B;
+  color: #525252;
 }
 
 :root[data-theme='dark'] .boot-subtitle {
@@ -3924,7 +3924,7 @@ body,
   width: 100%;
   height: 6px;
   border-radius: 999px;
-  background-color: #EDE5D8;
+  background-color: #EAEAEA;
   overflow: hidden;
   position: relative;
 }
@@ -3938,7 +3938,7 @@ body,
   inset: 0 auto 0 0;
   width: 42%;
   border-radius: 999px;
-  background-color: #27272A;
+  background-color: #000000;
   animation: boot-slide 1.35s ease-in-out infinite;
 }
 
@@ -3962,7 +3962,7 @@ body,
   margin: 14px 0 0;
   font-size: 12.5px;
   line-height: 1.4;
-  color: #71717A;
+  color: #666666;
 }
 
 :root[data-theme='dark'] .boot-hint {
@@ -3974,9 +3974,9 @@ body,
   min-height: 40px;
   padding: 0 18px;
   border-radius: 12px;
-  border: 1.5px solid #D6CCC0;
-  background-color: #FAF6F0;
-  color: #27272A;
+  border: 1.5px solid #CCCCCC;
+  background-color: #F7F7F7;
+  color: #000000;
   font-size: 13px;
   font-weight: 700;
   cursor: pointer;
@@ -3984,8 +3984,8 @@ body,
 }
 
 .boot-local-btn:hover {
-  background-color: #EDE5D8;
-  border-color: #27272A;
+  background-color: #EAEAEA;
+  border-color: #000000;
 }
 
 :root[data-theme='dark'] .boot-local-btn {

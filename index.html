@@ -6,7 +6,7 @@
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-title" content="AutoSlide" />
     <meta name="mobile-web-app-capable" content="yes" />
-    <meta name="theme-color" content="#F5EFE6" />
+    <meta name="theme-color" content="#FFFFFF" />
     <link rel="manifest" href="./manifest.webmanifest" />
     <link rel="icon" type="image/svg+xml" href="./icon.svg" />
     <link rel="apple-touch-icon" href="./icon-192.png" />
@@ -16,7 +16,7 @@
         var t = localStorage.getItem('autoslide-vocal:v1:theme') === 'dark' ? 'dark' : 'light';
         document.documentElement.setAttribute('data-theme', t);
         var m = document.querySelector('meta[name="theme-color"]');
-        if (m) m.setAttribute('content', t === 'dark' ? '#000000' : '#F5EFE6');
+        if (m) m.setAttribute('content', t === 'dark' ? '#000000' : '#FFFFFF');
       } catch (e) {}
     </script>
     <link rel="stylesheet" href="./styles.css" />

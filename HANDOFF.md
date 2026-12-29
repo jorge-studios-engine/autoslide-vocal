@@ -21,7 +21,7 @@
 ## O Que Mudou Nesta Execução (v0.9.1)
 1. **Tela de Carregamento Inicial / Splash Screen (`index.html`, `styles.css`, `src/ui/splashScreen.js`, `src/main.js`):**
    - HTML estático renderizado imediatamente antes dos módulos JS, evitando tela vazia/preta no carregamento.
-   - Fundo `#F5EFE6` (claro) / `#000000` (escuro), card central branco/elevado com bordas arredondadas (`28px`) e sombra suave.
+   - Fundo `#FFFFFF` (claro) / `#000000` (escuro), card central branco/elevado com bordas arredondadas (`28px`) e sombra suave.
    - Logo quadrada arredondada **`AS`**, título **"AutoSlide Vocal"**, subtítulo **"Preparando o louvor..."**, barra de progresso animada e texto **"Iniciando servidor • leva só alguns segundos"**.
    - `createBootController` consulta `GET /api/health` (via `buildApiUrl`), faz retry a cada `1.5s` (timeout `5s` por tentativa), executa fade-out suave em `200 OK` e entra no modo local automaticamente se offline (`navigator.onLine === false`) ou após `25s` (além de botão **"Entrar no modo local"** após `4s`).
 2. **Suporte a Front-End Estático + Backend no Render (`config.js`, `src/services/apiConfig.js`, `server.mjs`, `sw.js`, `syncChannel.js`, `modals.js`, `operatorView.js`):**

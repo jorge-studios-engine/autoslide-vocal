@@ -13,7 +13,7 @@ const STORAGE_KEYS = {
 };
 
 export const THEME_COLORS = {
-  light: '#F5EFE6',
+  light: '#FFFFFF',
   dark: '#000000',
 };
 
@@ -72,8 +72,8 @@ export const DEFAULT_PROJECTION_SETTINGS = {
   showBlockBadge: false,
   showSongTitle: false,
   uppercase: false,
-  bgColor: '#F5EFE6',
-  textColor: '#27272A',
+  bgColor: '#FFFFFF',
+  textColor: '#000000',
   transitionMs: 220,
 };
 

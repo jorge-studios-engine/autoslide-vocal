@@ -70,6 +70,9 @@
   - Criado `.gitignore` ignorando `.certs/`, `node_modules/`, logs, temporários e `.env*`.
   - Bateria ampliada para **60/60 testes unitários** (17 suites) e **28/28 arquivos** verificados com `node --check`.
   - *Nota de auditoria (confronto com v0.9.0):* `package.json` ainda mantém `"version": "0.1.0"`, sem impacto funcional no deploy ou testes.
+- **2026-12-29 — Tema Claro Básico Branco & Preto (v0.9.2):**
+  - Removido o fundo palha/bege (`#F5EFE6`/`#EDE5D8`) e o cinza escuro (`#27272A`) do modo claro a pedido do usuário.
+  - Novo padrão direto e limpo: **Claro** em branco (`#FFFFFF`) com texto/botões/ícones em preto (`#000000`) e **Escuro** em preto (`#000000`) com texto em branco (`#FFFFFF`), atualizado em `styles.css`, `index.html`, `manifest.webmanifest`, `icon.svg`, `src/services/storage.js` e docs.
 
 ## 2. Bugs Encontrados e Resolvidos
 1. **Ordem de verificação em `matchSlide` (`BELOW_THRESHOLD` vs `CURRENT_BEST`):**
