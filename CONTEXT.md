@@ -133,3 +133,6 @@ Slide Automatico/
    - Sempre ler `CONTEXT.md`, `HANDOFF.md` e `DOSSIE.md` antes de implementar qualquer novo prompt.
    - Atualizar os três documentos ao final de cada prompt executado.
    - Sempre incluir a seção `Sugestões extras / Oportunidades de melhoria`.
+13. **Fluxo contínuo Git / Render (autorizado pelo usuário):**
+   - Repositório oficial: `https://github.com/jorge-studios-engine/autoslide-vocal.git` (branch `main`, deploy automático no Render em `https://autoslide-te8e.onrender.com/`).
+   - Após cada mudança verificada, realizar automaticamente `git commit` e `git push origin main` (usando a conta `jorge-studios-engine` via `gh auth switch` e restaurando `jorgecesar` em seguida) para manter a produção sempre atualizada.

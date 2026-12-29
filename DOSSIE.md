@@ -77,6 +77,11 @@
   - Substituído o azul do karaokê (`#0369A1` no claro / `#38BDF8` no escuro) por **amarelo de fácil leitura** em ambos os temas para maior acessibilidade visual (inclusive para pessoas mais velhas):
     - **Modo Claro:** destaque estilo marca-texto (`#FDE047` de fundo com texto `#000000`, `padding`/`margin` compensados para não deslocar palavras).
     - **Modo Escuro:** texto amarelo vibrante (`#FACC15`) com brilho suave quente sobre `#000000`.
+- **2026-12-29 — Deploy em Produção no Render e Sync GitHub (v0.9.1 → v0.9.3):**
+  - Repositório inicializado e publicado em `https://github.com/jorge-studios-engine/autoslide-vocal.git` (commits `d872c4e`, `e7cc130`, `6bbfb65`).
+  - Serviço no ar no Render em `https://autoslide-te8e.onrender.com/` (`PORT=10000`, `httpsEnabled: false` pois TLS é gerenciado pelo proxy do Render, CORS ativo em `/api/*`).
+  - Lição operacional Windows + Google Drive: quando `edit_file` retornar erro de seção mapeada (`open styles.css`), gravar em arquivo temporário irmão e aplicar `renameSync` atômico resolve sem corrupção.
+  - Lição multi-conta GitHub CLI: esta máquina tem `jorgecesar` como ativa, `jorge-studios-engine` e `raethidesigner` autenticadas; o push no repositório oficial exige alternar temporariamente para `jorge-studios-engine` e restaurar `jorgecesar` no `finally`.
 
 ## 2. Bugs Encontrados e Resolvidos
 1. **Ordem de verificação em `matchSlide` (`BELOW_THRESHOLD` vs `CURRENT_BEST`):**
