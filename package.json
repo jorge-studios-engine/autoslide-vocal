@@ -1,0 +1,16 @@
+{
+  "name": "autoslide-vocal",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "App web local para projeção de letras com avanço automático por voz (zero dependências).",
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "node server.mjs",
+    "test": "node --test tests/*.test.js",
+    "check": "node --test tests/*.test.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

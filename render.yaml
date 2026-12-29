@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: autoslide-vocal
+    runtime: node
+    plan: free
+    buildCommand: echo "Zero dependencies"
+    startCommand: node server.mjs
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: 20

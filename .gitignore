@@ -1,0 +1,28 @@
+# Dependências e caches
+node_modules/
+.npm/
+
+# Certificados TLS autoassinados locais (nunca subir para o GitHub)
+.certs/
+
+# Logs e arquivos temporários
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.tmp
+*.temp
+*.swp
+*.bak
+
+# Variáveis de ambiente locais
+.env
+.env.*
+!.env.example
+
+# Sistema operacional / editores
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
