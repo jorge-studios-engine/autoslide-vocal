@@ -18,7 +18,10 @@
   - Projeção: `http://192.168.237.69:5173/?mode=projection`
 - **Healthcheck / Proxy:** `http://localhost:5173/api/health`
 
-## O Que Mudou Nesta Execução (v0.9.1)
+## O Que Mudou Nesta Execução (v0.9.1 → v0.9.3)
+0. **Tema Claro Branco & Preto (v0.9.2) + Karaokê Amarelo Acessível (v0.9.3):**
+   - Tema claro atualizado para branco puro (`#FFFFFF`) com texto/botões/ícones pretos (`#000000`).
+   - Karaokê trocado de azul para **amarelo de alto contraste** em ambos os temas (`#FDE047` marca-texto com texto preto no claro; `#FACC15` no escuro).
 1. **Tela de Carregamento Inicial / Splash Screen (`index.html`, `styles.css`, `src/ui/splashScreen.js`, `src/main.js`):**
    - HTML estático renderizado imediatamente antes dos módulos JS, evitando tela vazia/preta no carregamento.
    - Fundo `#FFFFFF` (claro) / `#000000` (escuro), card central branco/elevado com bordas arredondadas (`28px`) e sombra suave.

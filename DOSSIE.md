@@ -73,6 +73,10 @@
 - **2026-12-29 — Tema Claro Básico Branco & Preto (v0.9.2):**
   - Removido o fundo palha/bege (`#F5EFE6`/`#EDE5D8`) e o cinza escuro (`#27272A`) do modo claro a pedido do usuário.
   - Novo padrão direto e limpo: **Claro** em branco (`#FFFFFF`) com texto/botões/ícones em preto (`#000000`) e **Escuro** em preto (`#000000`) com texto em branco (`#FFFFFF`), atualizado em `styles.css`, `index.html`, `manifest.webmanifest`, `icon.svg`, `src/services/storage.js` e docs.
+- **2026-12-29 — Karaokê Amarelo de Alto Contraste (v0.9.3):**
+  - Substituído o azul do karaokê (`#0369A1` no claro / `#38BDF8` no escuro) por **amarelo de fácil leitura** em ambos os temas para maior acessibilidade visual (inclusive para pessoas mais velhas):
+    - **Modo Claro:** destaque estilo marca-texto (`#FDE047` de fundo com texto `#000000`, `padding`/`margin` compensados para não deslocar palavras).
+    - **Modo Escuro:** texto amarelo vibrante (`#FACC15`) com brilho suave quente sobre `#000000`.
 
 ## 2. Bugs Encontrados e Resolvidos
 1. **Ordem de verificação em `matchSlide` (`BELOW_THRESHOLD` vs `CURRENT_BEST`):**
